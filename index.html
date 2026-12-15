@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Shop - modern alışveriş deneyimi">
+  <title>Nova Shop | Online Alışveriş</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">✨ Yeni sezon fırsatları başladı — 750 TL üzeri ücretsiz kargo</div>
+  <header class="site-header">
+    <a class="logo" href="#"><span class="logo-mark">N</span> nova<span>shop.</span></a>
+    <nav class="main-nav">
+      <a href="#anasayfa">Ana Sayfa</a><a href="#urunler">Ürünler</a><a href="#hakkimizda">Hakkımızda</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Ara">⌕</button>
+      <button class="cart-button" id="cartToggle">Sepetim <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-copy">
+        <p class="eyebrow">YENİ SEZON • YENİ SEN</p>
+        <h1>Tarzını keşfet.<br><em>Farkını</em> yansıt.</h1>
+        <p class="hero-text">Günlük yaşamına ilham veren seçilmiş parçalar, şimdi tek bir yerde.</p>
+        <a class="primary-btn" href="#urunler">Alışverişe başla <span>→</span></a>
+        <div class="hero-note"><span class="avatars">● ● ●</span> 10.000+ mutlu alışveriş tutkunu</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="floating-card"><span>✦</span><div><b>Sezonun favorileri</b><small>Özenle senin için seçildi</small></div></div>
+        <div class="round-stamp">NOVA<br>STYLE<br>✳ 2026</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>↗</span><p><b>Ücretsiz kargo</b><small>750 TL ve üzeri siparişlerde</small></p></div>
+      <div><span>◇</span><p><b>Güvenli ödeme</b><small>Korunan alışveriş deneyimi</small></p></div>
+      <div><span>↺</span><p><b>Kolay iade</b><small>14 gün içinde iade imkânı</small></p></div>
+      <div><span>♡</span><p><b>Özenli seçim</b><small>Her gün yeni favoriler</small></p></div>
+    </section>
+
+    <section class="products-section" id="urunler">
+      <div class="section-heading">
+        <div><p class="eyebrow">SENİN İÇİN SEÇTİK</p><h2>Öne çıkan ürünler</h2></div>
+        <div class="filters">
+          <button class="filter active" data-category="Tümü">Tümü</button>
+          <button class="filter" data-category="Moda">Moda</button>
+          <button class="filter" data-category="Aksesuar">Aksesuar</button>
+          <button class="filter" data-category="Yaşam">Yaşam</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo">
+      <div><p class="eyebrow">KÜÇÜK BİR HATIRLATMA</p><h2>Kendine güzel<br>bir şey al. ♡</h2><p>Favori parçalarını keşfet, stiline kendi imzanı at.</p><a href="#urunler" class="light-btn">Ürünleri keşfet →</a></div>
+      <div class="promo-shape">N.</div>
+    </section>
+
+    <section class="about" id="hakkimizda">
+      <p class="eyebrow">NOVA SHOP HAKKINDA</p>
+      <h2>Güzel seçimler,<br><em>iyi hissettiren</em> detaylar.</h2>
+      <p>Nova Shop; stil, konfor ve günlük yaşamı güzelleştiren ürünleri bir araya getiren örnek bir online mağaza tasarımıdır.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">N</span> nova<span>shop.</span></a><p>© 2026 Nova Shop. Tüm hakları saklıdır.</p><div><a href="#anasayfa">Yukarı çık ↑</a></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><h3>Alışveriş sepetim</h3><button id="closeCart" class="close-btn">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Sepetinde henüz ürün yok.</p></div>
+    <div class="cart-bottom"><div><span>Toplam</span><b id="cartTotal">0 TL</b></div><button class="primary-btn checkout" id="checkoutBtn">Siparişi tamamla →</button><small>Demo mağazadır; gerçek ödeme alınmaz.</small></div>
+  </aside>
+  <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Ürün ara..."><button id="closeSearch">×</button></div>
+  <div class="toast" id="toast">Ürün sepete eklendi ✓</div>
+  <script src="script.js"></script>
+</body>
+</html>
